@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "SIA Campo Laboratorio Transferencia",
+  "short_name": "SIA Transferencia",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3f1",
+  "theme_color": "#153e37",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
